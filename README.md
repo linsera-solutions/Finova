@@ -4,6 +4,8 @@ Finova is a fictional B2B SaaS platform designed to demonstrate client-ready ful
 
 Finova helps small and growing businesses monitor their financial operations, track revenue streams and operating expenses, understand cash flow runway, and manage business insights from one centralized workspace.
 
+# Live Preview [Finova](https://finova-lilac-three.vercel.app/)
+
 ---
 
 ## 🌟 Key Features
